@@ -1,0 +1,101 @@
+body {
+    background-color: #1a202c;
+}
+#main {
+    width: 900px;
+    margin: 100px auto;
+}
+
+td {
+    width: 40px;
+    height: 40px;
+    border: 2px solid #000;
+    color: #fff;
+    font-size: 20px;
+    font-family: 'Roboto', sans-serif;
+}
+
+#firstrow, #secondrow, #textrow, #eightrow{
+    empty-cells: hide;
+}
+
+.number {
+    border: none;
+    text-align: center;
+    vertical-align: bottom;
+}
+
+.table {
+    text-align: center;
+}
+
+.yellow {
+    background-color: #ffd700;
+}
+
+.lightgreen {
+    background-color: #adff2f;
+}
+
+.purple {
+    background-color: #8a2be2;
+}
+
+.lightblue {
+    background-color: #87cefa;
+}
+
+.orange {
+    background-color: #ffa500;
+}
+
+.red {
+    background-color: #ff6347;
+}
+
+.magenta {
+    background-color: #ff1493;
+}
+
+.cyan {
+    background-color: #00ced1;
+}
+
+.color {
+    background-color: #32cd32;
+}
+
+.darkergreen {
+    background-color:#228b22;
+}
+
+.lightgrey {
+    background-color: #d3d3d3;
+}
+
+.blue {
+    background-color: #6a5acd;
+}
+
+.size {
+    font-size: 10px;
+
+}
+
+#number {
+    border: none;
+    text-align: right;
+}
+
+#heading {
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 10px;
+    font-weight: 600;
+    color: #fff;
+}
+abbr{
+    text-decoration: none;
+    font-size: 8px;
+    display: block;
+} 
